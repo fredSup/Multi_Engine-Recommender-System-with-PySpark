@@ -1,0 +1,9 @@
+# Traitement de données massives
+pyspark
+
+# Analyse de données et calcul numérique
+pandas
+numpy
+
+# Machine Learning et Similarité
+scikit-learn
